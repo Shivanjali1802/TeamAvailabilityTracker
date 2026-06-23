@@ -1,0 +1,333 @@
+/* =========================
+   GENERAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#eef2f7;
+
+    padding:40px;
+
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+
+}
+
+header h1{
+
+    font-size:36px;
+
+    margin-bottom:8px;
+
+}
+
+header p{
+
+    font-size:17px;
+
+    opacity:.9;
+
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+.table-header{
+
+    margin-bottom:20px;
+
+}
+
+.table-header h2{
+
+    color:#1e3a8a;
+
+}
+
+/* =========================
+   TABLE
+========================= */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+th{
+
+    padding:18px;
+
+    text-align:left;
+
+    font-size:18px;
+
+}
+
+td{
+
+    padding:18px;
+
+    border-bottom:1px solid #ddd;
+
+    font-size:17px;
+
+}
+
+tbody tr{
+
+    transition:.3s;
+
+}
+
+tbody tr:hover{
+
+    background:#f4f8ff;
+
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+
+.status{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    font-size:15px;
+
+}
+
+.available{
+
+    background:#dcfce7;
+
+    color:#15803d;
+
+}
+
+.busy{
+
+    background:#ffedd5;
+
+    color:#c2410c;
+
+}
+
+.dot{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+}
+
+.available .dot{
+
+    background:#22c55e;
+
+}
+
+.busy .dot{
+
+    background:#f97316;
+
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+button{
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.available-btn{
+
+    background:#16a34a;
+
+}
+
+.available-btn:hover{
+
+    background:#15803d;
+
+}
+
+.busy-btn{
+
+    background:#ea580c;
+
+}
+
+.busy-btn:hover{
+
+    background:#c2410c;
+
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+tbody tr{
+
+    animation:fadeIn .5s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    body{
+
+        padding:15px;
+
+    }
+
+    header h1{
+
+        font-size:28px;
+
+    }
+
+    table,
+    thead,
+    tbody,
+    th,
+    td,
+    tr{
+
+        display:block;
+
+    }
+
+    thead{
+
+        display:none;
+
+    }
+
+    tr{
+
+        margin-bottom:15px;
+
+        background:white;
+
+        border-radius:10px;
+
+        box-shadow:0 3px 8px rgba(0,0,0,.1);
+
+    }
+
+    td{
+
+        border:none;
+
+        padding:12px;
+
+    }
+
+}
